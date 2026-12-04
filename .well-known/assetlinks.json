@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "br.spotter.code",
+        "sha256_cert_fingerprints": ["29:43:76:85:BE:A3:33:F9:90:9B:D1:3E:58:91:DC:AD:BE:7E:1D:76:EF:A8:31:1D:4A:77:70:DC:74:19:CF:88"]
+      }
+    }]
